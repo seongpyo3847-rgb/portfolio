@@ -252,6 +252,28 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
     </div>
   </article>
 
+  <!-- 4b. Interferometer -->
+  <article class="pj rv" id="interferometer">
+    <div class="pj-h"><h3><span lang="ko">초소형 심우주 간섭계 nm급 편대 제어 — 추력 한계 재검증</span><span lang="en">Nanometer Formation Control for a Small-Sat Interferometer — Rechecked Against Thruster Limits</span></h3><span class="tag"><span lang="ko">3학년 2학기 · 인공위성시스템공학 · 개인 · 2026년 12월 재해석</span><span lang="en">Junior year, fall · Satellite Systems Engineering · individual · reanalyzed Dec 2026</span></span></div>
+    <span class="role"><span lang="ko">원 설계·보고서, 추력 포화 재해석·제어기 재설계 (MATLAB)</span><span lang="en">Original design and report; saturation reanalysis and controller redesign (MATLAB)</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">ASTERIA(초정밀 지향)·도요샛(편대 비행)·MarCO(심우주 항행) 기술을 묶어, 태양–지구 L2에서 12U 큐브샛 여러 대로 가상 대구경 간섭계를 만드는 임무를 제안했습니다. CW 방정식으로 상대 운동을 모델링하고, LQR(Q<sub>pos</sub> = 10¹⁴, R = 10⁻⁶)로 10 cm 초기 오차가 0.1초 안에 0.1 nm 수준으로 수렴한다고 결론 내렸습니다.</span><span lang="en">The mission combined ASTERIA (precision pointing), SNIPE (formation flying) and MarCO (deep-space navigation) into a virtual large-aperture interferometer built from 12U CubeSats at Sun–Earth L2. Relative motion was modeled with the CW equations, and an LQR (Q<sub>pos</sub> = 10¹⁴, R = 10⁻⁶) appeared to remove a 10 cm initial error to the 0.1 nm level within 0.1 s.</span></p>
+        <p><span lang="ko"><b>다시 확인해 보니.</b> 이 이득(K<sub>p</sub> = 10¹⁰ N/m)으로는 첫 순간 <b>10⁹ N</b>의 추력이 필요했습니다. 선정한 FEEP 추력기의 최대치(1 mN)보다 10¹²배 큰 값입니다. 보고서에 나온 100 Hz 제어 주기로 구현하면 포화가 없어도 불안정했고, ±1 mN 포화를 넣으면 위성이 ±10 cm로 끝없이 진동하며 하루 2.2 g의 추진제를 소모했습니다.</span><span lang="en"><b>On a second look,</b> that gain (K<sub>p</sub> = 10¹⁰ N/m) demands <b>10⁹ N</b> at the first instant — 10¹² times the 1 mN maximum of the selected FEEP thruster. At the report's own 100 Hz control rate the loop is unstable even without limits, and with ±1 mN saturation the spacecraft oscillate ±10 cm indefinitely while burning 2.2 g of propellant a day.</span></p>
+        <p><span lang="ko"><b>재설계.</b> 최대 추력이 1 mN을 넘지 않도록 R을 키우자 약 19분 만에 1 nm 이내로 수렴했습니다. 하지만 태양광압 외란 1 µN을 넣으면 100 µm 오차가 남아 요구조건을 못 맞췄고, 위치 적분(LQI)과 anti-windup을 추가해 외란이 있어도 약 33분 만에 1 nm 이내로 수렴시켰습니다.</span><span lang="en"><b>Redesign.</b> Raising R until peak thrust stays under 1 mN brings the error inside 1 nm in about 19 minutes. With a 1 µN solar-pressure disturbance, though, a 100 µm offset remains. Adding position integral action (LQI) with anti-windup removes it, reaching 1 nm in about 33 minutes with the disturbance present.</span></p>
+        <div class="k">
+          <div><b>10¹²×</b><span lang="ko">원 설계 요구 추력 / FEEP 최대 추력</span><span lang="en">Original thrust demand / FEEP maximum</span></div>
+          <div><b><span lang="ko">33분</span><span lang="en">33 min</span></b><span lang="ko">LQI, 태양광압 포함 1 nm 도달</span><span lang="en">LQI to 1 nm with solar pressure</span></div>
+          <div><b>1.55 mg</b><span lang="ko">수렴까지 추진제 (Δv 3.0 mm/s, Isp 4000 s)</span><span lang="en">Propellant to converge (Δv 3.0 mm/s, Isp 4000 s)</span></div>
+        </div>
+      </div>
+      <div class="figs">
+        <figure><img src="img/if_position.png" alt="Relative position error for original saturated LQR, retuned LQR and LQI" width="2113" height="831" loading="lazy"><figcaption><span lang="ko">상대 위치 오차 — 원 설계+포화(빨강)는 ±10 cm로 진동, 재설계 LQR(파랑)은 수렴하지만 태양광압이 있으면 100 µm에서 멈춤(회색), LQI(초록)는 1 nm 아래로 수렴</span><span lang="en">Relative position error — original LQR with saturation (red) oscillates at ±10 cm; retuned LQR (blue) converges but stalls at 100 µm under solar pressure (gray); LQI (green) goes below 1 nm</span></figcaption></figure>
+        <figure><img src="img/if_thrust.png" alt="Thrust history for original saturated LQR and LQI" width="2140" height="690" loading="lazy"><figcaption><span lang="ko">추력 — 원 설계는 ±1 mN을 계속 오가고, LQI는 초기 이후 0.25 mN 이내</span><span lang="en">Thrust — the original design bangs between ±1 mN forever; the LQI stays within 0.25 mN after the first moments</span></figcaption></figure>
+      </div>
+    </div>
+  </article>
+
   <!-- 5. Airfoil -->
   <article class="pj rv" id="airfoil">
     <div class="pj-h"><h3><span lang="ko">NLF(1)-0416 익형 형상 최적화</span><span lang="en">NLF(1)-0416 Airfoil Shape Optimization</span></h3><span class="tag"><span lang="ko">4학년 1학기 · 응용공기역학 및 설계 · 5인</span><span lang="en">Senior year, spring · Applied Aerodynamics and Design · team of 5</span></span></div>
