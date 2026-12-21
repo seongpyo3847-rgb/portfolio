@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>유승표 포트폴리오</title>
+<meta name="claude:search" content="항공우주공학 학부생의 한 페이지짜리 개인 포트폴리오 웹사이트로, 한국어와 영어를 위쪽 버튼으로 바꿔 볼 수 있다. CFD 검증, 자동조종장치 설계, 물로켓 발사 시험, 큐브위성 전력계 설계 등 프로젝트를 그림과 핵심 수치로 소개한다. 흰 바탕에 해석 그림 슬라이드를 대표 그림으로 쓴 이력서형 프로필 페이지.">
+<meta name="description" content="유승표 · 세종대학교 물리천문학과, 항공우주공학 복수전공. CFD·공력 해석, 비행제어, 위성 시스템 프로젝트 포트폴리오.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10141b);--ink:light-dark(#14171c,#e9ecf1);--mute:light-dark(#5a6270,#9aa3b2);--line:light-dark(#e3e6eb,#262d38);--soft:light-dark(#f3f5f8,#171d26);--red:#d6452c;--blue:light-dark(#1f4f9a,#7ea6e8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+:root[lang=en] [lang=ko],:root[lang=ko] [lang=en]{display:none!important}
+a{color:var(--blue)}
+h1,h2,h3{line-height:1.15;margin:0}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+figure{margin:0}figure img{display:block;width:100%;height:auto;background:#fff;border-radius:6px}
+figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+</style>
+<script>{const d=document.documentElement;d.classList.add("js");let l="ko";try{l=location.hash==="#en"?"en":(localStorage.getItem("lang")||"ko")}catch(e){}d.lang=l==="en"?"en":"ko"}</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;height:60px}
+header b{font-weight:700;font-size:17px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+.lg{display:flex;flex:none;border:1px solid var(--line);border-radius:7px;padding:2px}
+.lg button{height:34px;min-width:44px;border:0;background:none;color:var(--mute);font:inherit;font-size:13px;font-weight:600;border-radius:5px;cursor:pointer}
+.lg b{font-weight:600}.lg .s{display:none}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){header .w>b{display:none}nav{margin-left:0}nav a{padding:10px 6px;font-size:14px}header .w{gap:6px;padding:0 12px}.lg .f{display:none}.lg .s{display:inline}.lg button{min-width:40px}}
+</style>
+<header id="top"><div class="w"><b><span lang="ko">유승표</span><span lang="en">Seongpyo Yu</span></b>
+<nav><a href="#about"><span lang="ko">소개</span><span lang="en">About</span></a><a href="#projects"><span lang="ko">프로젝트</span><span lang="en">Projects</span></a><a href="#tools"><span lang="ko">툴</span><span lang="en">Tools</span></a><a href="#contact"><span lang="ko">연락처</span><span lang="en">Contact</span></a></nav>
+<div class="lg" role="group" aria-label="Language"><button type="button" data-lang="ko"><b class="f">한국어</b><b class="s">KO</b></button><button type="button" data-lang="en"><b class="f">English</b><b class="s">EN</b></button></div></div></header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.01em}
+.me{display:flex;align-items:center;gap:20px}.me img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line)}
+@media(max-width:400px){.me img{width:80px;height:80px}}
+.hero h1 small{display:block;font-size:.42em;font-weight:500;color:var(--mute);margin-top:10px;letter-spacing:0}
+.hero p.lead{font-size:18px;margin:22px 0 18px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:15px}
+.facts dt{color:var(--mute)}.facts dd{margin:0}
+.slides{display:grid}.slides figure{grid-area:1/1;opacity:0;transition:opacity .9s ease;pointer-events:none}.slides figure.on{opacity:1;pointer-events:auto}
+.slides img{aspect-ratio:2.1/1;object-fit:contain;border-radius:8px}
+.ctl{display:flex;align-items:center;gap:6px;margin-top:10px}
+.ctl button{min-width:44px;height:36px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;font:inherit;cursor:pointer}
+.ctl button:hover,.ctl button:focus-visible{background:var(--soft)}
+.ctl .pz{margin-left:auto;padding:0 14px;font-size:14px}
+#dots{display:flex;gap:2px}#dots button{min-width:28px;border:0;background:none;padding:0}#dots button::after{content:"";display:block;width:8px;height:8px;margin:auto;border-radius:50%;background:var(--line);transition:background .3s,width .3s}#dots button[aria-current=true]::after{background:var(--red);width:20px;border-radius:4px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);gap:28px}.hero{padding-top:32px}}
+</style>
+<section class="hero" id="about"><div class="w">
+  <div>
+    <div class="me"><img src="img/me.jpg" alt="유승표 Seongpyo Yu" width="480" height="480">
+      <h1><span lang="ko">유승표<small>Seongpyo Yu · 항공우주공학</small></span><span lang="en">Seongpyo Yu<small>유승표 · Aerospace Engineering</small></span></h1></div>
+    <p class="lead"><span lang="ko">공력·유동 해석과 비행제어 설계를 공부합니다. 해석 결과를 문헌·이론·실측과 맞대어 보고, 어긋나면 원인을 찾을 때까지 파고드는 방식으로 일합니다.</span><span lang="en">I study aerodynamic and flow analysis and flight control design. I check every result against literature, theory or measurement, and when they disagree I keep digging until I find out why.</span></p>
+    <dl class="facts">
+      <dt><span lang="ko">학교</span><span lang="en">School</span></dt><dd><span lang="ko">세종대학교 물리천문학과<br>항공우주공학 복수전공</span><span lang="en">Sejong University, Physics and Astronomy<br>Double major in Aerospace Engineering</span></dd>
+      <dt><span lang="ko">졸업</span><span lang="en">Graduation</span></dt><dd><span lang="ko">2027년 2월 예정</span><span lang="en">Expected February 2027</span></dd>
+      <dt><span lang="ko">학점</span><span lang="en">GPA</span></dt><dd><span lang="ko">전체 3.77 / 4.5 · 전공 3.71 / 4.5</span><span lang="en">3.77 / 4.5 overall · 3.71 / 4.5 major</span></dd>
+      <dt><span lang="ko">관심</span><span lang="en">Interests</span></dt><dd><span lang="ko">우주 추진 시스템, 방산 항공우주</span><span lang="en">Space propulsion systems, defense aerospace</span></dd>
+    </dl>
+  </div>
+  <div class="car" id="car" aria-roledescription="carousel" aria-label="CFD">
+    <div class="slides">
+      <figure class="on"><img src="img/cfd_vortex.png" alt="Cylinder wake vorticity, Re 100" width="853" height="431"><figcaption><span lang="ko">원기둥 Re 100 순간 와도장 — Cd 1.336 · St 0.165로 문헌값과 일치</span><span lang="en">Cylinder, Re 100, instantaneous vorticity — Cd 1.336 and St 0.165 match the literature</span></figcaption></figure>
+      <figure><img src="img/h_re1e4_vort.png" alt="Cylinder wake vorticity, Re 10000" width="1049" height="521"><figcaption><span lang="ko">원기둥 Re 10⁴ 순간 와도장 — 층류 비정상 해석</span><span lang="en">Cylinder, Re 10⁴, instantaneous vorticity — laminar transient run</span></figcaption></figure>
+      <figure><img src="img/h_re1e4_p.png" alt="Cylinder pressure field, Re 10000" width="1049" height="521"><figcaption><span lang="ko">원기둥 Re 10⁴ 순간 압력장 — 와류 중심이 저압 영역과 일치</span><span lang="en">Cylinder, Re 10⁴, instantaneous pressure — vortex cores sit in the low-pressure regions</span></figcaption></figure>
+      <figure><img src="img/h_cone.png" alt="Cone velocity field, Re 100" width="958" height="484"><figcaption><span lang="ko">원뿔 Re 100 속도장 — 재순환 1.49D, Cd 문헌 대비 −0.1%</span><span lang="en">Cone, Re 100, velocity field — 1.49D recirculation, Cd within −0.1% of the literature</span></figcaption></figure>
+    </div>
+    <div class="ctl"><button type="button" id="prev" aria-label="Previous">‹</button><span id="dots"></span><button type="button" id="next" aria-label="Next">›</button><button type="button" id="pause" class="pz"></button></div>
+  </div>
+</div></section>
+
+<style>
+.nums{background:var(--ink);color:var(--bg)}
+.nums .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:28px;padding-bottom:28px}
+.nums b{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:700;line-height:1.1}
+.nums i{font-style:normal;font-variant-numeric:tabular-nums}.nums div>span{font-size:14px;opacity:.75}
+@media(max-width:720px){.nums .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nums" aria-label="Key figures"><div class="w">
+  <div><b>+<i data-n="0.5" data-d="1">0.5</i>%</b><span lang="ko">원기둥 Re 100 Cd, 문헌 대비</span><span lang="en">Cylinder Re 100 Cd vs. literature</span></div>
+  <div><b>0.097 → <i data-n="0.29" data-d="2">0.29</i></b><span lang="ko">T-50 Dutch-roll 감쇠비 개선</span><span lang="en">T-50 Dutch-roll damping ratio</span></div>
+  <div><b>C<sub>D</sub>* <i data-n="1.295" data-d="3">1.295</i></b><span lang="ko">물로켓 실측 비거리로 역추정한 등가 항력계수</span><span lang="en">Equivalent drag coefficient back-solved from measured water-rocket range</span></div>
+  <div><b><i data-n="22.6" data-d="1">22.6</i>%</b><span lang="ko">큐브위성 임무·통신 반복 운용 전력 마진</span><span lang="en">CubeSat power margin in repeated mission/downlink operation</span></div>
+</div></section>
+
+<style>
+#projects{padding:64px 0 24px}
+.sec-h{font-size:clamp(28px,3.6vw,40px);font-weight:700;margin-bottom:8px}
+.sec-p{color:var(--mute);margin:0 0 40px;max-width:70ch}
+.pj{border-top:1px solid var(--line);padding:40px 0}
+.pj-h{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;margin-bottom:6px}
+.pj h3{font-size:clamp(22px,2.6vw,30px);font-weight:700}
+.tag{font-size:13px;color:var(--mute)}
+.role{display:inline-block;font-size:14px;background:color-mix(in srgb,var(--red) 12%,transparent);color:light-dark(#9c2a16,#ff9b86);padding:3px 10px;border-radius:4px;margin:6px 0 18px}
+.pj-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.pj p{margin:0 0 12px;max-width:68ch}
+.pj ul{margin:0 0 12px;padding-left:20px}.pj li{margin-bottom:4px}
+.pj .figs{display:grid;gap:16px}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.k div{background:var(--soft);border-radius:6px;padding:12px 14px}
+.k b{display:block;font-size:22px;font-weight:700;color:var(--red);line-height:1.2}
+.k div>span{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.pj-g{grid-template-columns:minmax(0,1fr)}.k{grid-template-columns:repeat(2,minmax(0,1fr))}}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 16px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.good{color:light-dark(#1d7a46,#6fd39b)}.bad{color:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 28px}
+.steps>div{border:1px solid var(--line);border-radius:8px;padding:16px}
+.steps h4{margin:0 0 6px;font-size:16px}.steps p{font-size:14.5px;margin:0}
+.steps small{display:block;color:var(--mute);font-size:13px;margin-bottom:4px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects"><div class="w">
+  <h2 class="sec-h"><span lang="ko">프로젝트</span><span lang="en">Projects</span></h2>
+  <p class="sec-p"><span lang="ko">학부 수업 텀프로젝트와 PBL에서 진행한 작업입니다. 팀 프로젝트는 제가 맡은 부분을 따로 표시했습니다.</span><span lang="en">Term projects and project-based coursework from my undergraduate program. For team projects, my own part is marked separately.</span></p>
+
+  <!-- 1. CFD -->
+  <article class="pj rv" id="cfd">
+    <div class="pj-h"><h3><span lang="ko">전산열유체 검증 시리즈</span><span lang="en">CFD Verification Series</span></h3><span class="tag"><span lang="ko">4학년 2학기 · 전산열유체역학 · 2인</span><span lang="en">Senior year, fall · Computational Thermo-Fluids · team of 2</span></span></div>
+    <span class="role"><span lang="ko">담당: 격자 생성, 솔버 설정</span><span lang="en">My part: meshing, solver setup</span></span>
+    <p><span lang="ko">열전도 → 관 유동 → 둔체 항력 순으로 난이도를 올리며, 매 단계 해석해·경험식·문헌값과 비교해 해석 설정을 검증했습니다.</span><span lang="en">Three modules of increasing difficulty, from heat conduction to pipe flow to bluff-body drag. Each setup was checked against an analytical solution, an empirical correlation or published data.</span></p>
+    <div class="steps rv">
+      <div><small>Module 1 · ANSYS Transient Thermal</small><h4><span lang="ko">1차원 과도 열전도</span><span lang="en">1D transient conduction</span></h4><p><span lang="ko">25 cm 강봉의 중앙점 40 °C 도달 시간을 해석해 477.91 s와 비교해 오차 0.54 s. 시간 간격을 100배 키워도 결과가 거의 변하지 않았고, 격자 분할이 정확도를 좌우함을 확인.</span><span lang="en">Time for the midpoint of a 25 cm steel rod to reach 40 °C was within 0.54 s of the analytical 477.91 s. A 100× larger time step barely changed the result; mesh resolution was what controlled accuracy.</span></p></div>
+      <div><small>Module 2 · Fluent 2D axisymmetric / 3D</small><h4><span lang="ko">원관 입구 영역 길이</span><span lang="en">Pipe entrance length</span></h4><p><span lang="ko">Re 100·1000에서 중심 최고속도 오차 −0.06%. 입구 길이 L<sub>e</sub>는 경험식 0.06·Re·D보다 4.0%·6.6% 짧았는데, 격자 4배·솔버 기법 변경에도 남아 경험식 근사 차이로 판단. Coupled 기법이 0.86 s로 SIMPLE 계열(14~16 s)보다 빨랐음.</span><span lang="en">At Re 100 and 1000, peak centerline velocity was off by −0.06%. Entrance length L<sub>e</sub> came out 4.0% and 6.6% shorter than the 0.06·Re·D correlation; the gap survived a 4× finer mesh and a change of scheme, so it was attributed to the correlation itself. The Coupled scheme solved in 0.86 s versus 14–16 s for the SIMPLE family.</span></p></div>
+      <div><small>Module 3 · Fluent steady / transient</small><h4><span lang="ko">원기둥·원뿔 항력계수</span><span lang="en">Cylinder and cone drag</span></h4><p><span lang="ko">Re 100·10⁴에서 층류와 난류 모델을 비교. 벽면 압력·전단을 Python으로 직접 적분해 Fluent의 Cd를 독립 검증(1% 이내 일치).</span><span lang="en">Laminar and turbulence models compared at Re 100 and 10⁴. Wall pressure and shear were integrated independently in Python to verify Fluent's Cd (agreement within 1%).</span></p></div>
+    </div>
+    <div class="pj-g">
+      <div>
+        <table class="stack">
+          <thead><tr><th><span lang="ko">형상 · Re</span><span lang="en">Body · Re</span></th><th><span lang="ko">모델</span><span lang="en">Model</span></th><th><span lang="ko">Cd (해석)</span><span lang="en">Cd (CFD)</span></th><th><span lang="ko">문헌</span><span lang="en">Reference</span></th><th><span lang="ko">오차</span><span lang="en">Error</span></th></tr></thead>
+          <tbody>
+            <tr><td><span lang="ko">원기둥 100</span><span lang="en">Cylinder 100</span></td><td><span lang="ko">층류 비정상</span><span lang="en">Laminar, transient</span></td><td class="n">1.336</td><td class="n">1.33</td><td class="n good">+0.5%</td></tr>
+            <tr><td><span lang="ko">원기둥 10⁴</span><span lang="en">Cylinder 10⁴</span></td><td>Transition SST</td><td class="n">1.569</td><td class="n">≈1.2</td><td class="n bad">+31%</td></tr>
+            <tr><td><span lang="ko">원뿔 100</span><span lang="en">Cone 100</span></td><td><span lang="ko">층류</span><span lang="en">Laminar</span></td><td class="n">1.039</td><td class="n">1.040</td><td class="n good">−0.1%</td></tr>
+            <tr><td><span lang="ko">원뿔 10⁴</span><span lang="en">Cone 10⁴</span></td><td><span lang="ko">층류</span><span lang="en">Laminar</span></td><td class="n">0.0475</td><td class="n">≈0.5</td><td class="n bad">−91%</td></tr>
+            <tr><td><span lang="ko">원뿔 10⁴</span><span lang="en">Cone 10⁴</span></td><td>k-ω SST</td><td class="n">0.550</td><td class="n">≈0.5</td><td class="n good">+10%</td></tr>
+          </tbody>
+        </table>
+        <p><span lang="ko"><b>원뿔 Re 10⁴, 층류에서 −91%.</b> 축대칭 층류 계산에서는 후류가 섞이지 않아 밑면에 역류가 생기고, 밑면 Cp가 +0.31로 양압이 되어 압력항력을 대부분 상쇄했습니다. 후류 운동량 두께 기준 Re<sub>θ</sub> ≈ 2,600으로 정상 후류 한계(≈95)를 크게 넘는다는 근거로 k-ω SST를 적용했고, 밑면 Cp가 −0.32로 바뀌며 오차가 +10%로 줄었습니다.</span><span lang="en"><b>Cone at Re 10⁴: −91% with a laminar model.</b> In an axisymmetric laminar run the wake has no mixing, so reverse flow builds up behind the base and pushes base Cp to +0.31, cancelling most of the pressure drag. The wake momentum-thickness Reynolds number Re<sub>θ</sub> ≈ 2,600 is far above the ≈95 limit for a steady wake, which justified switching to k-ω SST. Base Cp flipped to −0.32 and the error dropped to +10%.</span></p>
+        <p><span lang="ko"><b>원기둥 Re 10⁴, +31% 잔류.</b> 난류 모델을 바꿔도 Strouhal 수는 0.14 → 0.23으로 개선됐지만, 기저압 Cp<sub>b</sub> ≈ −1.95(실험 −1.05)는 그대로였습니다. 2D 평면 가정에서 와류가 원기둥 가까이 강하게 형성되는 구조적 한계로 판단했습니다.</span><span lang="en"><b>Cylinder at Re 10⁴: +31% remains.</b> Changing the turbulence model improved the Strouhal number from 0.14 to 0.23, but base pressure stayed at Cp<sub>b</sub> ≈ −1.95 against −1.05 in experiment. I attribute this to the 2D planar assumption, which forms vortices too strongly and too close to the body.</span></p>
+      </div>
+      <div class="figs">
+        <figure><img src="img/cfd_cone.png" alt="Cone at Re 10000, laminar vs k-omega SST velocity fields" width="1600" height="430" loading="lazy"><figcaption><span lang="ko">원뿔 Re 10⁴ — 층류(좌, Cd 0.0475) vs k-ω SST(우, Cd 0.550)</span><span lang="en">Cone, Re 10⁴ — laminar (left, Cd 0.0475) vs k-ω SST (right, Cd 0.550)</span></figcaption></figure>
+        <figure style="max-width:420px"><img src="img/cfd_cp.png" alt="Mean surface pressure coefficient on the cylinder" width="1160" height="950" loading="lazy"><figcaption><span lang="ko">원기둥 Re 10⁴ 표면 평균 Cp — 기저압이 실험보다 낮게 예측됨</span><span lang="en">Cylinder, Re 10⁴, mean surface Cp — base pressure predicted lower than experiment</span></figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 2. Autopilot -->
+  <article class="pj rv" id="autopilot">
+    <div class="pj-h"><h3><span lang="ko">T-50 횡·방향 방위각 자동조종장치</span><span lang="en">T-50 Lateral-Directional Heading Autopilot</span></h3><span class="tag"><span lang="ko">4학년 2학기 · 자동제어 · 개인</span><span lang="en">Senior year, fall · Automatic Control · individual</span></span></div>
+    <span class="role"><span lang="ko">전체 설계·해석·보고서 작성</span><span lang="en">Full design, analysis and report</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">고도 10,000 ft, Mach 0.8에서 T-50의 선형 횡·방향 모델은 Dutch-roll 감쇠비가 0.097로 MIL 규격 기준(0.19)의 절반 수준이었습니다. 안쪽 루프부터 하나씩 닫아 가며 자동조종장치를 구성했습니다.</span><span lang="en">At 10,000 ft and Mach 0.8, the T-50's linear lateral-directional model has a Dutch-roll damping ratio of 0.097, about half the MIL requirement of 0.19. I built the autopilot by closing loops one at a time, from the inside out.</span></p>
+        <ul lang="ko">
+          <li><b>Yaw damper</b> — 근궤적에서 감쇠비 0.3 지점의 K<sub>r</sub> = 7.81 선정. 이후 루프 추가로 감쇠가 줄어드는 것을 고려해 여유를 둠</li>
+          <li><b>Roll attitude hold</b> — 근사 모델에서 ζ = 0.7, ω<sub>n</sub> = 4 rad/s가 되도록 K<sub>p</sub>, K<sub>φ</sub> 설계 후 전체 4차 모델로 재검증</li>
+          <li><b>Washout filter</b> — τ = 0.5 / 1 / 3 s 비교 후 Dutch-roll 성분을 통과시키면서 정상 선회를 방해하지 않는 1 s 선정</li>
+          <li><b>ARI · Heading hold</b> — 선회 진입 시 옆미끄럼 억제, 뱅크각 명령 30° 제한</li>
+        </ul>
+        <ul lang="en">
+          <li><b>Yaw damper</b> — K<sub>r</sub> = 7.81 chosen where the root locus crosses ζ = 0.3, leaving margin for the damping lost when later loops close</li>
+          <li><b>Roll attitude hold</b> — K<sub>p</sub> and K<sub>φ</sub> set for ζ = 0.7, ω<sub>n</sub> = 4 rad/s on a reduced model, then rechecked on the full 4th-order model</li>
+          <li><b>Washout filter</b> — compared τ = 0.5, 1 and 3 s; chose 1 s, which passes the Dutch-roll band without fighting steady turns</li>
+          <li><b>ARI and heading hold</b> — suppress sideslip on turn entry; bank command limited to 30°</li>
+        </ul>
+        <div class="k">
+          <div><b>0.34</b><span lang="ko">최종 Dutch-roll 감쇠비</span><span lang="en">Final Dutch-roll damping ratio</span></div>
+          <div><b>29.2 dB · 81.5°</b><span lang="ko">세 루프 최소 이득·위상 여유</span><span lang="en">Minimum gain and phase margin across three loops</span></div>
+          <div><b>116.7 s</b><span lang="ko">방위각 30° 명령 98% 도달, 오버슈트 0</span><span lang="en">To 98% of a 30° heading step, no overshoot</span></div>
+        </div>
+        <p><span lang="ko">롤·요 미계수 L′<sub>β</sub>, N′<sub>β</sub>를 각각 ±30% 바꾼 9개 조합에서도 모두 안정했고 Dutch-roll 감쇠비는 0.280 이상을 유지했습니다. MATLAB/Simulink로 해석했습니다.</span><span lang="en">All nine combinations of ±30% changes in L′<sub>β</sub> and N′<sub>β</sub> stayed stable, with Dutch-roll damping of at least 0.280. Analysis in MATLAB/Simulink.</span></p>
+      </div>
+      <figure><img src="img/ap_step.png" alt="Time response to a 30 degree heading step" width="668" height="770" loading="lazy"><figcaption><span lang="ko">방위각 30° 계단 응답 — 조종면 변위 δ<sub>roll</sub> 5.3°, δ<sub>R</sub> 2.1°로 제한(21°, 30°) 이내</span><span lang="en">30° heading step response — surface deflections δ<sub>roll</sub> 5.3° and δ<sub>R</sub> 2.1°, within the 21° and 30° limits</span></figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 3. Rocket -->
+  <article class="pj rv" id="rocket">
+    <div class="pj-h"><h3><span lang="ko">물로켓 설계·발사 시험과 오차 분석</span><span lang="en">Water Rocket: Design, Flight Test and Error Analysis</span></h3><span class="tag"><span lang="ko">4학년 1학기 · 로켓공학 및 설계 · 3인</span><span lang="en">Senior year, spring · Rocket Engineering and Design · team of 3</span></span></div>
+    <span class="role"><span lang="ko">담당: 비행 시뮬레이션 코드, Arduino 계측·사출 회로</span><span lang="en">My part: flight simulation code, Arduino instrumentation and ejection circuit</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">목표 비거리 50 m와 25 m 지점 탑재체 사출을 임무로, 액체·기체 추진 구간과 2D 비행역학을 모델링했습니다. 내부 압력은 폴리트로픽 과정(n = 1.2)으로 두고 Python <code>solve_ivp</code>(RK45)로 적분했습니다. 제작 후 건질량이 0.25 → 0.35 kg으로 늘어 발사각 52.9°, 물 700 mL, 50 psi로 조건을 다시 탐색했습니다.</span><span lang="en">The mission was a 50 m range with payload ejection at 25 m. I modeled the water and air thrust phases and 2D flight dynamics, treating tank pressure as a polytropic process (n = 1.2) and integrating with Python <code>solve_ivp</code> (RK45). After the build, dry mass grew from 0.25 to 0.35 kg, so I re-searched launch conditions and settled on 52.9°, 700 mL of water and 50 psi.</span></p>
+        <div class="k">
+          <div><b>48.6 → 35.7 m</b><span lang="ko">보정 시뮬레이션 예측 vs 실측 비거리</span><span lang="en">Corrected prediction vs. measured range</span></div>
+          <div><b>15.98 g</b><span lang="ko">MPU6050 최대 가속도, 추진 약 147 ms</span><span lang="en">Peak acceleration (MPU6050), ~147 ms burn</span></div>
+          <div><b>1.295</b><span lang="ko">실측 재현 등가 항력계수 (설계값의 4.5배)</span><span lang="en">Equivalent drag coefficient matching the flight (4.5× the design value)</span></div>
+        </div>
+        <p><span lang="ko"><b>궤적 비교.</b> 설계 시뮬레이션, 영상 Tracker, 기압 센서 기반 궤적을 겹쳐 보면 상승 구간과 최고점(12.5~13.7 m)은 비교적 잘 맞았지만, 최종 비거리에서 크게 벌어졌습니다. 노즐 효율, 발사대 이탈 손실, 자세 변화를 하나로 묶어 등가 항력계수로 정량화했습니다.</span><span lang="en"><b>Trajectory comparison.</b> Overlaying the simulation, video tracking and barometer-based trajectories, the climb and apogee (12.5–13.7 m) agreed reasonably well, but the final range fell well short. I lumped nozzle losses, launch-rail losses and attitude changes into a single equivalent drag coefficient to put a number on the gap.</span></p>
+        <p><span lang="ko"><b>사출 실패 원인.</b> 서보모터 구동 순간 전압 강하로 Arduino Nano가 리셋됐고, 발사 가속도에 밀린 배선이 스프링 사출 장치를 눌러 고착시켰습니다. 개선안으로 모터 전원 이원화, 보호 다이오드, 배선 고정과 격벽 추가를 제시했습니다.</span><span lang="en"><b>Why ejection failed.</b> The voltage drop when the servo fired reset the Arduino Nano, and wiring pushed back by launch acceleration jammed the spring ejector. Proposed fixes: a separate motor supply, protection diodes, tied-down wiring and a bulkhead.</span></p>
+      </div>
+      <div class="figs">
+        <figure><img src="img/rk_traj.png" alt="Water rocket trajectories: simulation, video tracking and Arduino estimate" width="1600" height="855" loading="lazy"><figcaption><span lang="ko">설계 시뮬레이션(파랑) vs 영상 Tracking(빨강) vs Arduino 추정 궤적</span><span lang="en">Design simulation (blue) vs. video tracking (red) vs. Arduino-based estimate</span></figcaption></figure>
+        <figure><img src="img/rk_circuit.png" alt="Wiring of Arduino Nano, pressure sensor, accelerometer, SD module and servo" width="1600" height="912" loading="lazy"><figcaption><span lang="ko">탑재 계측·사출 회로 (Arduino Nano · MPU6050 · 기압 센서 · SD)</span><span lang="en">Onboard instrumentation and ejection circuit (Arduino Nano · MPU6050 · barometer · SD)</span></figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4. CubeSat EPS -->
+  <article class="pj rv" id="cubesat">
+    <div class="pj-h"><h3><span lang="ko">3U 큐브위성 CCTV 개념설계 — 전력계(EPS)</span><span lang="en">3U CubeSat "CCTV" Conceptual Design — Electrical Power System</span></h3><span class="tag"><span lang="ko">4학년 1학기 · 종합설계1 · 팀 KATRACK (7인)</span><span lang="en">Senior year, spring · Capstone Design 1 · team KATRACK (7)</span></span></div>
+    <span class="role"><span lang="ko">담당: EPS 서브시스템 (전력 생성·저장·분배, 안전모드 조건)</span><span lang="en">My part: EPS subsystem (generation, storage, distribution, safe-mode criteria)</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">해상·산악 등 지상 수신망이 없는 지역의 항공기 ADS-B(1090 MHz) 신호를 390 km dawn-dusk 궤도에서 수신해 KARI 지상국으로 X-band 다운링크하는 3U 큐브위성입니다.</span><span lang="en">A 3U CubeSat in a 390 km dawn-dusk orbit that receives aircraft ADS-B signals (1090 MHz) over oceans and mountains with no ground coverage, and downlinks them over X-band to the KARI ground station.</span></p>
+        <ul lang="ko">
+          <li>부품 데이터시트로 운용 모드별 소비 전력표 작성 → 하루 평균 6.63 W, 요구조건을 <b>7 W 이상 생산</b>으로 설정</li>
+          <li>ISIS iEPS Type C(배터리 45 Wh) + 전개형 태양전지판 10셀 선정, 전압 도메인 VD0~VD3로 분배 구조 설계</li>
+          <li>컨버터 95%, BCR 95%, contingency·margin 각 10%를 반영해 궤도 1주기 전력 수지 검토</li>
+          <li>배터리 SOC 30% 이하를 안전모드 진입 조건으로 정의</li>
+        </ul>
+        <ul lang="en">
+          <li>Built a per-mode power table from component datasheets → 6.63 W daily average, so the requirement was set at <b>≥ 7 W generated</b></li>
+          <li>Selected an ISIS iEPS Type C (45 Wh battery) with 10 cells on deployable panels; designed distribution across voltage domains VD0–VD3</li>
+          <li>Per-orbit power balance with 95% converter and BCR efficiency, plus 10% contingency and 10% margin</li>
+          <li>Defined battery SOC ≤ 30% as the safe-mode entry condition</li>
+        </ul>
+        <div class="k">
+          <div><b>22.6%</b><span lang="ko">임무·통신 반복 시 여분/소비 전력</span><span lang="en">Surplus-to-consumption ratio, mission/downlink cycling</span></div>
+          <div><b><span lang="ko">6셀 → 부족</span><span lang="en">6 cells → deficit</span></b><span lang="ko">패널 미전개 시 하루 전력 수지 적자</span><span lang="en">Daily power balance goes negative without deployed panels</span></div>
+          <div><b>14.2%</b><span lang="ko">통신 1회 평균 SOC 강하 (10셀)</span><span lang="en">Average SOC drop per pass (10 cells)</span></div>
+        </div>
+        <p><span lang="ko">하루 평균 통신 2.4회, 총 743 s를 세 번의 펄스로 나눠 SOC를 시뮬레이션해 태양전지판 전개가 필수임을 확인했습니다.</span><span lang="en">Simulating SOC over a day with 2.4 passes (743 s total, split into three pulses) confirmed that deployable panels are required.</span></p>
+      </div>
+      <div class="figs">
+        <figure><img src="img/cap_pdd.png" alt="Power distribution diagram" width="602" height="297" loading="lazy"><figcaption><span lang="ko">전력 분배 다이어그램</span><span lang="en">Power distribution diagram</span></figcaption></figure>
+        <figure><img src="img/cap_soc.png" alt="Battery energy over one day of mission and communication modes" width="932" height="292" loading="lazy"><figcaption><span lang="ko">임무·통신 운용 시 하루 배터리 SOC (10셀)</span><span lang="en">Battery SOC over one day of mission/downlink operation (10 cells)</span></figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5. Airfoil -->
+  <article class="pj rv" id="airfoil">
+    <div class="pj-h"><h3><span lang="ko">NLF(1)-0416 익형 형상 최적화</span><span lang="en">NLF(1)-0416 Airfoil Shape Optimization</span></h3><span class="tag"><span lang="ko">4학년 1학기 · 응용공기역학 및 설계 · 5인</span><span lang="en">Senior year, spring · Applied Aerodynamics and Design · team of 5</span></span></div>
+    <span class="role"><span lang="ko">담당: 최적화 자동화 코드 "Auto" 개발</span><span lang="en">My part: wrote the "Auto" optimization code</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">순항 400 km/h급 경항공기(Swearingen SX-300)의 자연층류 익형을 기준으로 항력 감소와 양항비 향상을 목표로 재설계했습니다. 조건은 Re 6.73×10⁶, M 0.33, N<sub>crit</sub> 9입니다.</span><span lang="en">Redesign of the natural-laminar-flow airfoil of a 400 km/h light aircraft (Swearingen SX-300) for lower drag and higher lift-to-drag ratio, at Re 6.73×10⁶, M 0.33, N<sub>crit</sub> 9.</span></p>
+        <p><span lang="ko"><b>Auto 코드 (MATLAB).</b> 익형을 CST 계수로 피팅하고, 각 계수를 기준값 ±5% 안에서 <code>simulannealbnd</code>로 탐색하며 후보마다 XFOIL을 자동 실행합니다. 목적함수는 최소 항력계수 감소와 최대 양항비 증가를 0.5:0.5로 묶었고, 상하면 교차·두께(12~20%) 이탈·XFOIL 미수렴에는 penalty를 줬습니다.</span><span lang="en"><b>Auto (MATLAB).</b> Fits the airfoil with CST coefficients, searches each within ±5% of baseline using <code>simulannealbnd</code>, and runs XFOIL on every candidate automatically. The objective weights lower minimum drag and higher maximum L/D equally, with penalties for crossed surfaces, thickness outside 12–20% and XFOIL non-convergence.</span></p>
+        <p><span lang="ko"><b>결과.</b> 양항비만 최대화한 GUI 도구(CB2) 결과는 L/D 219로 최고점은 높았지만, 4° 이후 상면 천이점이 0.45c → 0.25c로 앞당겨지며 급락했습니다. Auto 결과는 L/D 183으로 2~6° 구간에서 평탄하게 유지되고 피칭 모멘트도 안정적이어서 최종안으로 선정했습니다. 팀 성능지표 기준 기존 대비 46% 향상입니다.</span><span lang="en"><b>Result.</b> A GUI tool (CB2) maximizing L/D alone reached a higher peak of 219, but past 4° the upper-surface transition point jumped forward from 0.45c to 0.25c and performance collapsed. The Auto design peaked at 183, stayed flat across 2–6° and kept a reasonable pitching moment, so it was chosen as the final shape — a 46% gain on the team's performance index.</span></p>
+      </div>
+      <figure><img src="img/af_ld.png" alt="Lift-to-drag ratio vs angle of attack for three airfoils" width="1526" height="1253" loading="lazy"><figcaption><span lang="ko">받음각별 L/D — 기준 NLF-0416(파랑), Auto 최적안 case 1(빨강), CB2 case 2(초록)</span><span lang="en">L/D vs. angle of attack — baseline NLF-0416 (blue), Auto design case 1 (red), CB2 case 2 (green)</span></figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 6. Supersonic -->
+  <article class="pj rv" id="supersonic">
+    <div class="pj-h"><h3><span lang="ko">다이아몬드 익형 초음속 유동 해석</span><span lang="en">Supersonic Flow over a Diamond Airfoil</span></h3><span class="tag"><span lang="ko">3학년 1학기 · 압축성 공기역학 · 개인</span><span lang="en">Junior year, spring · Compressible Aerodynamics · individual</span></span></div>
+    <span class="role"><span lang="ko">전체 해석·이론 계산·보고서 작성</span><span lang="en">Full analysis, theory and report</span></span>
+    <div class="pj-g">
+      <div>
+        <p><span lang="ko">고도 20 km, M<sub>∞</sub> = 4.53, 중심각 22.2°의 다이아몬드 익형을 Linux 환경의 Euler 2D 코드(Roe 플럭스)로 해석하고 MATLAB으로 후처리했습니다. 경사 충격파(θ–β–M 관계)와 Prandtl–Meyer 팽창파 이론값과 비교했습니다.</span><span lang="en">A diamond airfoil (22.2° included angle) at 20 km altitude and M<sub>∞</sub> = 4.53, solved with a 2D Euler code (Roe flux) on Linux and post-processed in MATLAB. Results were compared with oblique-shock (θ–β–M) and Prandtl–Meyer expansion theory.</span></p>
+        <div class="k">
+          <div><b>26.12°</b><span lang="ko">전방 경사 충격파 각 β</span><span lang="en">Leading-edge shock angle β</span></div>
+          <div><b>16,212 Pa</b><span lang="ko">전방 경사면 압력 이론값 (CFD ≈ 17,000)</span><span lang="en">Front-face pressure, theory (CFD ≈ 17,000)</span></div>
+          <div><b>0.033 / 0.034</b><span lang="ko">α = 0° C<sub>D</sub> 이론 / CFD</span><span lang="en">C<sub>D</sub> at α = 0°, theory / CFD</span></div>
+        </div>
+      </div>
+      <figure><img src="img/ca_mach.png" alt="Mach number field around a diamond airfoil" width="542" height="410" loading="lazy"><figcaption><span lang="ko">α = 0° 마하수 분포 — 전방 경사 충격파와 어깨부 팽창파</span><span lang="en">Mach number at α = 0° — leading-edge oblique shocks and expansion at the shoulders</span></figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
+<style>
+#tools{background:var(--soft);padding:56px 0}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
+.tl div{background:var(--bg);border-radius:8px;padding:16px 18px}
+.tl b{display:block;font-size:17px;margin-bottom:4px}
+.tl div>span{font-size:14px;color:var(--mute)}
+</style>
+<section id="tools"><div class="w">
+  <h2 class="sec-h"><span lang="ko">툴</span><span lang="en">Tools</span></h2>
+  <div class="tl rv">
+    <div><b>ANSYS Fluent · Mechanical</b><span lang="ko">격자 생성, 정상/비정상 유동, 난류·천이 모델, 과도 열전달</span><span lang="en">Meshing, steady and transient flow, turbulence and transition models, transient heat transfer</span></div>
+    <div><b>MATLAB · Simulink</b><span lang="ko">제어기 설계·근궤적·주파수 응답, 최적화, 후처리</span><span lang="en">Controller design, root locus, frequency response, optimization, post-processing</span></div>
+    <div><b>Python</b><span lang="ko">SciPy 수치 적분, CFD 결과 직접 적분 검증</span><span lang="en">SciPy integration, independent checks of CFD results</span></div>
+    <div><b>XFOIL · XFLR5</b><span lang="ko">2D 익형 해석, 자동화 최적화 루프</span><span lang="en">2D airfoil analysis, automated optimization loops</span></div>
+    <div><b>Arduino</b><span lang="ko">IMU·기압 센서 계측, SD 로깅, 서보 구동</span><span lang="en">IMU and barometer logging to SD, servo actuation</span></div>
+    <div><b>Linux</b><span lang="ko">Euler 2D 해석 코드 실행</span><span lang="en">Running a 2D Euler solver</span></div>
+  </div>
+</div></section>
+
+<style>
+#contact{padding:56px 0 72px}
+#contact .mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 0}
+#contact .mail a{font-size:clamp(22px,3vw,30px);font-weight:600;text-decoration:none;color:var(--ink);border-bottom:3px solid var(--red)}
+#copy{height:40px;padding:0 16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;font:inherit;font-size:14px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:20px 0;font-size:13px;color:var(--mute)}
+</style>
+<section id="contact"><div class="w">
+  <h2 class="sec-h"><span lang="ko">연락처</span><span lang="en">Contact</span></h2>
+  <p class="mail"><a href="mailto:bbab10@naver.com">bbab10@naver.com</a><button type="button" id="copy"></button></p>
+</div></section>
+<footer><div class="w">© 2026 <span lang="ko">유승표</span><span lang="en">Seongpyo Yu</span> · <a href="#top"><span lang="ko">맨 위로</span><span lang="en">Back to top</span></a></div></footer>
+
+<script>
+{
+const R=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const T={ko:{pause:'멈춤',play:'재생',copy:'복사',copied:'복사됨',fail:'직접 복사해 주세요',title:'유승표 포트폴리오'},en:{pause:'Pause',play:'Play',copy:'Copy',copied:'Copied',fail:'Copy it manually',title:'Seongpyo Yu — Portfolio'}};
+const L=()=>R.lang==='en'?'en':'ko';
+const pz=document.getElementById('pause'),cp=document.getElementById('copy');
+let run=!rm,t,k=0;
+// table labels for phone layout
+const labels=()=>{for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest('table').rows[0].cells[i];c.dataset.l=(h?.querySelector(`[lang=${L()}]`)||h)?.textContent||''}};
+const setLang=l=>{R.lang=l;try{localStorage.setItem('lang',l)}catch(e){}document.title=T[l].title;document.querySelectorAll('.lg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));pz.textContent=run?T[l].pause:T[l].play;cp.textContent=T[l].copy;labels()};
+document.querySelectorAll('.lg button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+// carousel
+const figs=[...document.querySelectorAll('#car .slides figure')],dots=document.getElementById('dots');
+dots.innerHTML=figs.map((_,i)=>`<button type="button" aria-label="${i+1}"></button>`).join('');
+const db=[...dots.children];
+const show=i=>{k=(i+figs.length)%figs.length;figs.forEach((f,j)=>f.classList.toggle('on',j===k));db.forEach((b,j)=>b.setAttribute('aria-current',j===k))};
+const tick=()=>{clearInterval(t);if(run)t=setInterval(()=>show(k+1),4500)};
+const setRun=v=>{run=v;pz.textContent=run?T[L()].pause:T[L()].play;tick()};
+db.forEach((b,j)=>b.onclick=()=>{show(j);tick()});
+document.getElementById('prev').onclick=()=>{show(k-1);tick()};
+document.getElementById('next').onclick=()=>{show(k+1);tick()};
+pz.onclick=()=>setRun(!run);
+document.getElementById('car').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){show(k-1);tick()}if(e.key==='ArrowRight'){show(k+1);tick()}});
+show(0);setLang(L());setRun(run);
+// count-up
+const cnt=el=>{const n=+el.dataset.n,d=+el.dataset.d,t0=performance.now(),D=1200;const f=now=>{const p=Math.min(1,(now-t0)/D),e=1-(1-p)**3;el.textContent=(n*e).toFixed(d);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');if(!rm)e.target.querySelectorAll('[data-n]').forEach(cnt);io.unobserve(e.target)}),{threshold:.12});
+document.querySelectorAll('.rv,.nums').forEach(el=>{if(rm)el.classList.add('in');else io.observe(el)});
+// copy
+cp.onclick=async()=>{const l=L();try{await navigator.clipboard.writeText('bbab10@naver.com');cp.textContent=T[l].copied}catch{cp.textContent=T[l].fail}setTimeout(()=>cp.textContent=T[L()].copy,1800)};
+}
+</script>
+</body>
+</html>
